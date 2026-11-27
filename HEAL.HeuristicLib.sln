@@ -1,6 +1,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.12.35728.132
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11903.348 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C68DA1AA-87E6-411E-B117-C2E48815E70F}"
 EndProject
@@ -37,6 +37,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeuristicLib.Tests.Scenarios", "test\HeuristicLib.Tests.Scenarios\HeuristicLib.Tests.Scenarios.csproj", "{20B0D63B-CAF7-4843-8DBE-64D4E22A6BD3}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeuristicLib.PythonInterop", "src\HeuristicLib.PythonInterop\HeuristicLib.PythonInterop.csproj", "{EE4E859A-E4E5-480C-9127-B72B06946EE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TryingStuff", "test\TryingStuff\TryingStuff.csproj", "{BF015DD4-B327-48BE-BD62-0CC645A75336}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -168,6 +170,18 @@ Global
 		{EE4E859A-E4E5-480C-9127-B72B06946EE2}.Release|x64.Build.0 = Release|Any CPU
 		{EE4E859A-E4E5-480C-9127-B72B06946EE2}.Release|x86.ActiveCfg = Release|Any CPU
 		{EE4E859A-E4E5-480C-9127-B72B06946EE2}.Release|x86.Build.0 = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|x64.Build.0 = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Debug|x86.Build.0 = Debug|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|x64.ActiveCfg = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|x64.Build.0 = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|x86.ActiveCfg = Release|Any CPU
+		{BF015DD4-B327-48BE-BD62-0CC645A75336}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -183,5 +197,9 @@ Global
 		{3569C034-451F-4074-8660-BD2B915198D9} = {D42FE33C-631E-48BA-A487-CCB84E372009}
 		{20B0D63B-CAF7-4843-8DBE-64D4E22A6BD3} = {7D61D99E-D0EF-4AC1-8182-520A1990C4AC}
 		{EE4E859A-E4E5-480C-9127-B72B06946EE2} = {C68DA1AA-87E6-411E-B117-C2E48815E70F}
+		{BF015DD4-B327-48BE-BD62-0CC645A75336} = {7D61D99E-D0EF-4AC1-8182-520A1990C4AC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A42B25CD-B3CD-410C-A2EE-494F51B98A57}
 	EndGlobalSection
 EndGlobal
